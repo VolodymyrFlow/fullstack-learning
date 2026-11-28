@@ -1,0 +1,15 @@
+const pizzeriaName = "Sasy";
+const pizzaName = "Margherita";
+const price = 20;
+let quantity = 1;
+const isDelivery = true;
+console.log(pizzeriaName);
+console.log(pizzaName);
+console.log(price);
+console.log(quantity);
+console.log(isDelivery);
+let pizzaCost = price * quantity;
+console.log(pizzaCost);
+quantity = 2;
+pizzaCost = price * quantity;
+console.log(pizzaCost);
