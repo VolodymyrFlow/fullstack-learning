@@ -1,0 +1,13 @@
+const pizzaName = "Cotto";
+console.log("Pizza:", pizzaName);
+const price = 30;
+let quantity = 2;
+const deliveryPrice = 10;
+let isPaid = false;
+let fullPrice = price * quantity + deliveryPrice;
+console.log("Total:", fullPrice);
+quantity = 1;
+fullPrice = price * quantity + deliveryPrice;
+console.log("Total:", fullPrice);
+isPaid = true;
+console.log("Paid:", isPaid);
