@@ -18,3 +18,21 @@ for (let i = 1; i <= 5; i++) {
     promoTotal = promoTotal + 20;
   }
 }
+console.log("Promo total:", promoTotal); // 115
+
+let tipsTotal = 0;
+
+for (let i = 1; i <= 6; i++) {
+  let tips;
+
+  if (i <= 4) {
+    tips = 10;
+  } else {
+    tips = 30;
+  }
+
+  console.log("Table", i, "tip:", tips);
+
+  tipsTotal = tipsTotal + tips;
+}
+console.log("Total tips:", tipsTotal); // 100
